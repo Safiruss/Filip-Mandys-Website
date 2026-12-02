@@ -13,12 +13,6 @@ no_groups: true
 Examining the impact that information and communication technologies have on productivity and energy efficiency in the UK transport sector. Comparisons across various countries are made.
 </details>
 
-[**Consumer behaviour and the uptake of solar panels**](https://dx.doi.org/10.2139/ssrn.5894723) <br>
-S. Taneja and <u>F. Mandys</u>
-<details style="margin-top: -15px; margin-bottom: 20px;"><summary><i>Short Abstract</i></summary>
-Examining the key drivers that motivate consumers to install solar photovoltaic and solar thermal panels in the United Kingdom. The Understanding Society dataset is employed, and an adaptive Lasso and binomial logit model is applied.
-</details>
-
 [**Energy expenditure of low-income households**](https://dx.doi.org/10.2139/ssrn.6349021) <br>
 <u>F. Mandys</u>, V. Beran, R. Jahoda, and J. Špeciánová
 <details style="margin-top: -15px; margin-bottom: 20px;"><summary><i>Short Abstract</i></summary>

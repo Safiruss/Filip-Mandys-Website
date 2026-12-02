@@ -5,6 +5,9 @@ categories: [media]
 no_groups: true
 ---
 
+**September 2026**, &nbsp; *Full Fact* <br> 
+[Are UK household energy bills the ‘highest in Europe’?](https://fullfact.org/environment/andy-burnham-nigel-farage-household-energy-bills/)
+
 **March 2025**, &nbsp; *The Times* <br> 
 [Super-sized farms or rooftop panels? The new divisions over solar](https://www.thetimes.com/uk/environment/article/solar-panels-farmland-food-security-times-earth-wdb6dlhk8)
 

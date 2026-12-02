@@ -9,6 +9,9 @@ no_groups: true
 
 ## Research Papers
 
+[**Consumer behaviour and the uptake of solar panels**](https://doi.org/10.1016/j.eneco.2026.109682) &nbsp; (2027) <br>
+S. Taneja and <u>F. Mandys</u> | *Energy Economics*
+
 [**Climate issues in portfolio investment decisions: A comparison of private equity and venture capital**](https://doi.org/10.1080/13691066.2024.2351218) &nbsp; (2025) <br>
 J. Block, L. Benz, H. Krämer-Eis, A. Botsari, F. Lang, and <u>F. Mandys</u> | *Venture Capital*
 
